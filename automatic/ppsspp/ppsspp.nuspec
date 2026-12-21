@@ -9,7 +9,7 @@
     <title>ppsspp (Install)</title>
     <authors>Henrik Rydgård</authors>
     <projectUrl>https://www.ppsspp.org</projectUrl>
-    <iconUrl>https://rawcdn.githack.com/hrydgard/ppsspp/493122a2fcf9ff538e242fe2844f019b53afd483/icons/icon-512.svg</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/hrydgard/ppsspp@267700baf996270cbc17dc8df31d6f817f6a25b2/icons/icon-512.svg</iconUrl>
     <copyright>© PPSSPP Project 2012-2025. PSP is a trademark of Sony, Inc.</copyright>
     <licenseUrl>https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT</licenseUrl>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
