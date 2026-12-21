@@ -2,8 +2,8 @@
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $desktopDir = [Environment]::GetFolderPath("Desktop")
 $programFiles = [Environment]::GetFolderPath("ProgramFiles")
-$url = 'https://www.ppsspp.org/files/1_20_4/PPSSPPSetup.exe'
-$checksum = '1635152e05ae756f1e068a1495c50d6cbf648f2d1fe6edc93e764b3014ea01f3'
+$url = 'https://www.ppsspp.org/files/2_0_1/PPSSPPSetup.exe'
+$checksum = '5ad5c745b2a31a323d2d8713ed62ed1fbbe6ff697952fb8942c594098ba2bb63'
 $pp = Get-PackageParameters
 
 $packageArgs = @{
