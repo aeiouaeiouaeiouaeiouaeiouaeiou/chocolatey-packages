@@ -6,11 +6,11 @@
     <releaseNotes>https://www.ppsspp.org/news</releaseNotes>
     <packageSourceUrl>https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/chocolatey-packages/tree/master/automatic/ppsspp</packageSourceUrl>
     <owners>aeiouaeiouaeiouaeiouaeiouaeiou</owners>
-    <title>ppsspp (Install)</title>
+    <title>PPSSPP (Install)</title>
     <authors>Henrik Rydgård</authors>
     <projectUrl>https://www.ppsspp.org</projectUrl>
     <iconUrl>https://cdn.jsdelivr.net/gh/hrydgard/ppsspp@267700baf996270cbc17dc8df31d6f817f6a25b2/icons/icon-512.svg</iconUrl>
-    <copyright>© PPSSPP Project 2012-2025. PSP is a trademark of Sony, Inc.</copyright>
+    <copyright>© PPSSPP Project 2012-2027. PSP is a trademark of Sony, Inc.</copyright>
     <licenseUrl>https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT</licenseUrl>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
     <projectSourceUrl>https://github.com/hrydgard/ppsspp</projectSourceUrl>
